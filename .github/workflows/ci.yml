@@ -29,7 +29,7 @@ jobs:
       pull-requests: write
       contents: write
 
-    if: ${{ github.actor == 'dependabot[bot]' && github.event_name == 'pull_request' }}
+    if: ${{ (github.actor == 'dependabot[bot]' || github.actor == 'renovate[bot]') && github.event_name == 'pull_request' }}
 
     steps:
       - id: metadata
