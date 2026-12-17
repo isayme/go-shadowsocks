@@ -45,7 +45,7 @@
       "groupName": "docker images"
     },
     {
-      "matchUpdateTypes": ["patch", "minor", "digest"],
+      "matchUpdateTypes": ["patch", "minor"],
       "automerge": true
     }
   ]
